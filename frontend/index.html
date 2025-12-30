@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quick-Link - URL Shortener</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      font-size: 16px;
+    }
+
+    button {
+      padding: 12px 24px;
+      background: #007bff;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:disabled {
+      background: #aaa;
+    }
+
+    #result {
+      margin-top: 20px;
+      font-size: 18px;
+    }
+
+    #error {
+      color: red;
+      margin-top: 10px;
+    }
+
+    #loading {
+      display: none;
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>QuickLink URL Shortener</h1>
+  <p>Enter a URL to shorten (must include http/https)</p>
+
+  <input type="url" id="urlInput" placeholder="https://example.com/very/long/url" required />
+  <button id="shortenBtn">Shorten</button>
+
+  <div id="loading">Shortening...</div>
+  <div id="error"></div>
+  <div id="result"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
